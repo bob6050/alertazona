@@ -11,7 +11,7 @@ App de reporte ciudadano comunitario desarrollada con Flutter y Firebase.
 ## Configuración para desarrollo
 
 ### 1. Clonar el repositorio
-git clone https://github.com/tu-usuario/alertazona.git
+git clone https://github.com/bob6050/alertazona.git
 cd alertazona
 
 ### 2. Instalar dependencias
